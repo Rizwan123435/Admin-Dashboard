@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Admin Dashboard Pro</title>
+
+<link rel="stylesheet" href="style16.css">
+
+</head>
+
+<body>
+
+<div class="layout">
+
+<!-- SIDEBAR -->
+<aside class="sidebar">
+
+<h2>ADMIN</h2>
+
+<nav>
+
+<a class="active">Dashboard</a>
+<a>Users</a>
+<a>Analytics</a>
+<a>Orders</a>
+<a>Messages</a>
+<a>Settings</a>
+
+</nav>
+
+</aside>
+
+
+<!-- MAIN CONTENT -->
+<div class="main">
+
+<header class="topbar">
+
+<input id="search" placeholder="Search...">
+
+<div class="top-right">
+
+<span class="notification">🔔</span>
+<img src="https://i.pravatar.cc/40">
+
+</div>
+
+</header>
+
+
+<!-- DASHBOARD CARDS -->
+
+<section class="cards">
+
+<div class="card">
+<h3>Total Users</h3>
+<p id="users">0</p>
+</div>
+
+<div class="card">
+<h3>Revenue</h3>
+<p>$12,450</p>
+</div>
+
+<div class="card">
+<h3>Orders</h3>
+<p>320</p>
+</div>
+
+<div class="card">
+<h3>Visitors</h3>
+<p>4,120</p>
+</div>
+
+</section>
+
+
+<!-- CHART AREA -->
+
+<section class="chart">
+
+<canvas id="myChart"></canvas>
+
+</section>
+
+
+<!-- TABLE -->
+
+<section class="table-area">
+
+<h2>Recent Users</h2>
+
+<table>
+
+<thead>
+<tr>
+<th>Name</th>
+<th>Email</th>
+<th>Status</th>
+</tr>
+</thead>
+
+<tbody id="userTable"></tbody>
+
+</table>
+
+</section>
+
+</div>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="script16.js"></script>
+
+</body>
+</html>
